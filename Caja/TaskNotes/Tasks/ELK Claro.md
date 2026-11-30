@@ -390,3 +390,21 @@ El Compose quedó configurado para iniciarse automáticamente al arrancar el ser
 `74532342`
 
 ![[Pasted image 20261130085126.png]]
+
+./compose.yaml
+./filebeat/filebeat.yml
+./logstash/pipeline/api-rest/classify.rb
+./logstash/pipeline/api-rest/consolidate.rb
+./logstash/pipeline/api-rest/pipeline.conf
+./logstash/pipeline/classify.rb
+./logstash/pipeline/consolidate.rb
+./logstash/pipeline/elasticsearch-output/pipeline.conf
+./logstash/pipeline/intake/pipeline.conf
+./logstash/pipeline/pipeline.conf
+./logstash/pipeline/socket-documenta/classify.rb
+./logstash/pipeline/socket-documenta/consolidate.rb
+./logstash/pipeline/socket-documenta/pipeline.conf
+./logstash/pipelines.yml
+./replay/backups/consolidate.rb.pre-slim
+./replay/filebeat.yml
+./replay/start.sh

@@ -388,3 +388,5 @@ El Compose quedó configurado para iniciarse automáticamente al arrancar el ser
 **La siguiente fase es validar la calidad funcional de API REST y Socket antes de considerar finalizada la implementación.**
 
 `74532342`
+
+![[Pasted image 20261130085126.png]]

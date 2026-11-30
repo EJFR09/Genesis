@@ -396,11 +396,11 @@ El Compose quedó configurado para iniciarse automáticamente al arrancar el ser
 ./logstash/pipeline/api-rest/classify.rb
 ./logstash/pipeline/api-rest/consolidate.rb
 ./logstash/pipeline/api-rest/pipeline.conf
-./logstash/pipeline/classify.rb
-./logstash/pipeline/consolidate.rb
+./logstash/pipeline/classify.rb x
+./logstash/pipeline/consolidate.rb x
 ./logstash/pipeline/elasticsearch-output/pipeline.conf
 ./logstash/pipeline/intake/pipeline.conf
-./logstash/pipeline/pipeline.conf
+./logstash/pipeline/pipeline.conf x
 ./logstash/pipeline/socket-documenta/classify.rb
 ./logstash/pipeline/socket-documenta/consolidate.rb
 ./logstash/pipeline/socket-documenta/pipeline.conf

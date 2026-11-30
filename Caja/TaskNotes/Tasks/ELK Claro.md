@@ -390,6 +390,7 @@ El Compose quedó configurado para iniciarse automáticamente al arrancar el ser
 `74532342`
 
 ![[Pasted image 20261130085126.png]]
+![[Pasted image 20261130105543.png]]
 
 ./compose.yaml
 ./filebeat/filebeat.yml

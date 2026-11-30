@@ -414,3 +414,4 @@ El Compose quedó configurado para iniciarse automáticamente al arrancar el ser
 cd /home/payment/.config/ingestion
 
 less -N +294 logstash/logs/claro-documenta-routlog.txt
+

@@ -409,3 +409,8 @@ El Compose quedó configurado para iniciarse automáticamente al arrancar el ser
 ./replay/backups/consolidate.rb.pre-slim
 ./replay/filebeat.yml
 ./replay/start.sh
+
+`126180541`
+cd /home/payment/.config/ingestion
+
+less -N +294 logstash/logs/claro-documenta-routlog.txt

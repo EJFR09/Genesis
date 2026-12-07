@@ -1,9 +1,8 @@
 ---
 status: open
 priority: low
-scheduled: 2026-12-07
 dateCreated: 2026-12-07T12:42:02.305-03:00
-dateModified: 2026-12-07T12:54:14.719-03:00
+dateModified: 2026-12-07T14:26:57.367-03:00
 tags:
   - task
 ---

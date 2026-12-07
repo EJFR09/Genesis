@@ -1,8 +1,8 @@
 ---
 status: open
-priority: high
+priority: normal
 dateCreated: 2026-10-04T21:55:41.062-03:00
-dateModified: 2026-10-19T13:47:42.506-03:00
+dateModified: 2026-12-07T12:39:09.749-03:00
 tags:
   - task
 ---

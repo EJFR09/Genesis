@@ -1,10 +1,11 @@
 ---
-status: open
+status: done
 priority: normal
 dateCreated: 2026-10-30T15:01:53.230-03:00
-dateModified: 2026-11-08T21:08:12.992-03:00
+dateModified: 2026-12-07T12:36:19.660-03:00
 tags:
   - task
+completedDate: 2026-12-07
 ---
 ## Entregables:
 * [x] Requerimientos PDF

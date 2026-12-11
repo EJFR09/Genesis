@@ -30,3 +30,108 @@ tags:
 * [ ] monitorización
 * [ ] Preugntar sobre actualizar service desk
 
+Perfecto. Confirmamos que el nuevo `consolidate.rb` está disponible dentro del contenedor y que Logstash fue reiniciado.
+
+## **1. Verificar que los pipelines arrancaron correctamente**
+
+```
+podman logs --since 2m logstash 2>&1 \
+  | grep -Ei 'Pipelines running|Pipeline started|error|exception|failed'
+```
+
+Debemos comprobar que estén activos los cinco pipelines:
+
+- `intake`
+    
+- `api-rest`
+    
+- `socket-collector`
+    
+- `socket-infonet`
+    
+- `elasticsearch-output`
+    
+
+## **2. Eliminar los índices anteriores**
+
+Desde **Kibana → Dev Tools (Testing)**:
+
+```
+GET _cat/indices/es02-payment_py-transactions-*?v
+```
+
+Una vez confirmado que son exclusivamente los índices de prueba:
+
+```
+DELETE es02-payment_py-transactions-*
+```
+
+## **3. Iniciar el replay**
+
+Desde Testing:
+
+```
+cd /home/payment/.config/ingestion/replay
+
+./start.sh
+
+podman logs -f filebeat-replay
+```
+
+## **4. Verificar los resultados en Elasticsearch**
+
+**Cantidad total de documentos:**
+
+```
+GET es02-payment_py-transactions-*/_count
+```
+
+**Cobertura por procesadora:**
+
+```
+GET es02-payment_py-transactions-*/_search
+{
+  "size": 0,
+  "aggs": {
+    "procesadoras": {
+      "terms": {
+        "field": "labels.processor.keyword",
+        "size": 10
+      },
+      "aggs": {
+        "con_PaqueteEntrada": {
+          "filter": {
+            "exists": {
+              "field": "document.PaqueteEntrada.ID_Prestadora"
+            }
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+**Ejemplo del nuevo documento Socket:**
+
+```
+GET es02-payment_py-transactions-*/_search
+{
+  "size": 1,
+  "_source": [
+    "labels.processor",
+    "document.Socket",
+    "document.PaqueteEntrada",
+    "document.transaction"
+  ],
+  "query": {
+    "exists": {
+      "field": "document.PaqueteEntrada.ID_Prestadora"
+    }
+  }
+}
+```
+
+Con estas consultas podremos verificar si la modificación realmente funciona.
+
+**Estado actual:** código actualizado y reinicio ejecutado; arranque de pipelines y validación funcional pendientes de confirmación.

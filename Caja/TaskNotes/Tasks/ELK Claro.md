@@ -32,27 +32,8 @@ tags:
 
 Perfecto. Confirmamos que el nuevo `consolidate.rb` está disponible dentro del contenedor y que Logstash fue reiniciado.
 
-## **1. Verificar que los pipelines arrancaron correctamente**
 
-```
-podman logs --since 2m logstash 2>&1 \
-  | grep -Ei 'Pipelines running|Pipeline started|error|exception|failed'
-```
-
-Debemos comprobar que estén activos los cinco pipelines:
-
-- `intake`
-    
-- `api-rest`
-    
-- `socket-collector`
-    
-- `socket-infonet`
-    
-- `elasticsearch-output`
-    
-
-## **2. Eliminar los índices anteriores**
+## **1. Eliminar los índices anteriores**
 
 Desde **Kibana → Dev Tools (Testing)**:
 
@@ -66,7 +47,7 @@ Una vez confirmado que son exclusivamente los índices de prueba:
 DELETE es02-payment_py-transactions-*
 ```
 
-## **3. Iniciar el replay**
+## **2. Iniciar el replay**
 
 Desde Testing:
 
@@ -78,7 +59,7 @@ cd /home/payment/.config/ingestion/replay
 podman logs -f filebeat-replay
 ```
 
-## **4. Verificar los resultados en Elasticsearch**
+## **3. Verificar los resultados en Elasticsearch**
 
 **Cantidad total de documentos:**
 
@@ -111,27 +92,14 @@ GET es02-payment_py-transactions-*/_search
   }
 }
 ```
+## **3. Iniciar el replay**
 
-**Ejemplo del nuevo documento Socket:**
+Desde Testing:
 
 ```
-GET es02-payment_py-transactions-*/_search
-{
-  "size": 1,
-  "_source": [
-    "labels.processor",
-    "document.Socket",
-    "document.PaqueteEntrada",
-    "document.transaction"
-  ],
-  "query": {
-    "exists": {
-      "field": "document.PaqueteEntrada.ID_Prestadora"
-    }
-  }
-}
+cd /home/payment/.config/ingestion/replay
+
+./start.sh
+
+podman logs -f filebeat-replay
 ```
-
-Con estas consultas podremos verificar si la modificación realmente funciona.
-
-**Estado actual:** código actualizado y reinicio ejecutado; arranque de pipelines y validación funcional pendientes de confirmación.

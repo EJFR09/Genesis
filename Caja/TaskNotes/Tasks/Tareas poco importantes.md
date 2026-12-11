@@ -2,7 +2,7 @@
 status: open
 priority: low
 dateCreated: 2026-12-07T12:42:02.305-03:00
-dateModified: 2026-12-07T14:26:57.367-03:00
+dateModified: 2026-12-10T20:43:59.357-03:00
 tags:
   - task
 ---
@@ -12,6 +12,17 @@ tags:
 * Epecias y alimentos potenciantes
 * Organizra la información migrada de notion
 * Transcribir lo siguiente siguiendo nuestros principios
+
+	* [ ] Habitos
+		* [ ] Dicción
+		* [ ] Respiración
+		* [ ] Ejercicio
+		* [ ] Tiempo
+		* [ ] Familia
+	* [ ] visualizar el futuro 
+	* [ ] visualizar el pasado
+	* [ ] Aceptar esas cosas que nos hacen diferentes, que nos funcionan a nosotros y al resto no, hablar en voz alta, caminar en circulos, grabarnos, saludar y ser sociable 
+
   * Comunicación 
   - [ ] Eliminar lo que sobra
   - [ ] Cambiar el tono

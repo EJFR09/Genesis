@@ -29,3 +29,14 @@ tags:
 * [ ] keystore
 * [ ] monitorización
 * [ ] Preugntar sobre actualizar service desk
+
+
+Actualmente tenemos preparado el despliegue mediante Podman rootless con el usuario payment. El problema es que su GraphRoot está ubicado en `/home`, donde solamente disponemos de 1,1 GiB libres.
+
+Verificamos que ya existe un filesystem de 100 GiB en `/var/lib/containers`, con 93 GiB disponibles. Queremos consultar si podemos aprovecharlo mediante un directorio dedicado o si prefieren asignarnos un filesystem independiente de 10 GiB.
+
+Nuestro requisito principal es preservar las imágenes existentes y realizar el cambio sin afectar las aplicaciones productivas ni reiniciar el servidor.
+
+
+
+Linger permite que el gestor systemd del usuario se inicie durante el arranque del servidor y permanezca disponible después del cierre de las sesiones.

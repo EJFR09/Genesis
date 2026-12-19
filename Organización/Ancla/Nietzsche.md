@@ -1,6 +1,4 @@
 ## Filosofía
- - Amarnos, sin ego, solo orgullo de nuestras acciones y esencia.
-- Vivir en el presente, el pasado no podemos cambiarlo y el futuro es incierto.
 - **Dicotomia del control:** Centrar la energía solo en lo que depende de nosotros (juicios, valores, acciones) y aceptar con serenidad lo externo (eventos, acciones de otros, reputación).
 - **Sabiduría Práctica:** Navegar situaciones complejas con lógica y calma.
 - **Virtud:** Actuar con virtud es la única fuente de la verdadera felicidad, considerando todo lo demás como indiferente. La voluntad de poder, exisitir significa avanzar.

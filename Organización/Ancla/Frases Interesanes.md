@@ -10,14 +10,6 @@
 	* El talento no gana solo, Kobe ganó con equipo
 * Entender lo que las personas necesitan no lo que quieren
 * Eliminar lo que sobra de todos los procesos
-* Comunicación
-	* Cambier el tono y moverte con energia
-	* Usar judo, las personas luchan por imponer sus ideas, consumiendo bastante energia, en vez de ir contracorriente,  deja que las cosas caigan por su peso, diciendo solo lo necesario. 
-* Ingeniero
-	* Solucionamos problemas
-	* Ver opciones con probabilidades
-	* Aplicar sistemas
-	* Eliminar lo que sobra
 * Esencialismo
 	* Se trata de elegir lo más importante del día, la semana, el mes, el año y cumplirlo
 	* No tenemos forma de hacer exelente varias cosas a la vez

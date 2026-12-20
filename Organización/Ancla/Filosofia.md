@@ -11,4 +11,6 @@
 	- **Amor Fati**: Amar la vida, en las buenas y en las malas.
 	- **Dicotomia del control:** Centrar la energía solo en lo que depende de nosotros y aceptar con serenidad lo externo.
 	- **Equilibrio:** No se puede vivir solo de orden, se debe amar y tener desorden en la vida.
-3. 
+3. Esencialismo
+	* Solo hay 1 cosa importante
+	* Mantener las cosas simples

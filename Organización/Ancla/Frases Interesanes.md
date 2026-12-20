@@ -10,9 +10,7 @@
 	* El talento no gana solo, Kobe ganó con equipo
 * Entender lo que las personas necesitan no lo que quieren
 * Eliminar lo que sobra de todos los procesos
-* Esencialismo
-	* Se trata de elegir lo más importante del día, la semana, el mes, el año y cumplirlo
-	* No tenemos forma de hacer exelente varias cosas a la vez
+
 ## Filosofía
 1. Mantener las cosas estupidamente simples
 2. Hacer las preguntas basicas
@@ -22,9 +20,6 @@
 	2. Elgir las batallas y retirarse de ser necesario
 	3. Vivir en el ahora
 	4. Destinar mi esfuerzo en aquello que puedo controlar
-4. Amor Fati: Vivir la vida de una manera en la que me gustaria volver a vivirla siempre
-	1. Todos brillamos en colores diferentes, es nuestro deber aportar ese color unico
-5. Equilibrio: Aceptar el desorden dentro del orden
-	1. Encapsular comportamiento por eventos
+]]
 
  

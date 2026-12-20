@@ -8,6 +8,7 @@
 2. Esencialismo
 	* Solo hay 1 cosa importante
 	* Mantener las cosas simples
+	* Eliminar lo que sobra de todos los procesos
 3. **Virtud:** La vida, exisitir significa avanzar.
 	- **Fortaleza**: Afrontar los problemas de frente y superarlos con dignidad.
 	- **Sabiduría Práctica:** Navegar situaciones complejas con lógica y calma.

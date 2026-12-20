@@ -1,4 +1,4 @@
-## Frases Interesantes
+## Info interesante
 - Sheldon cuando mueras y vayas al cielo, Dios no te va preguntar, por qué no fuiste igual que Albert Enstein, pero quizás sí te diga, por qué no fuiste Sheldon
 - Analizar a las personas emocionalmente
 - Alejarte lo suficiente para ver todo el cuadro

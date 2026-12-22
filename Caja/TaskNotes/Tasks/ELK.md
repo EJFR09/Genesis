@@ -13,34 +13,9 @@ tags:
 * Bloque 1: https://wiki.roshka.com/es/platform-engineering/cliente/brosco/elk/playbooks/elk-ssh-rsync
 	* ServerHml: ssh -p 6722 -l devops 10.69.0.20
 
-### Ultima reu
-* 2-3 semanas de margen
-* Priorizar accesos a terminales 
 ### Tareas
-* **Auditoría SSH:** centralizar registros de acceso a servidores y generar alertas.
-	* [x] Recuperar stack ELK
-	* [x] Retirar agentes legacy
-	* [x] Conseguir conectividad desde aws a los servidores dev
-	* [x] Generar convención para rsync a servidores
-	* [ ] Implementar el procesamiento de eventos SSH
-	- [ ] Validar el reprocesamiento de logs históricos
-	- [ ] Construir el dashboard de auditoría SSH
-	- [x] Restringir y validar el acceso SSH de auditoría
-	- [x] Automatizar rsync mediante cron
-	- [ ] Configurar alertas en Kibana
-	- [ ] Validación integral y documentación
-	* [ ] Verifcar consumo
-	* [ ] Conseguir conectividad desde aws a los servidores hml
-- **Métricas de infraestructura:** monitorizar CPU, RAM, disco y load en DEV y HML.
-	- [x] Implementar Metcbeat
-	- [x] Implementar script de verificacion de consumo 
-	- [ ] Verificar consumo
-- **Métricas de Tomcat/JVM:** monitorizar recursos y comportamiento de Tomcat.
-	- [ ] Implementar JMX
-	- [ ] Verificar consumo
-- **Análisis de consumo vs recursos**: proponer aumento de recursos
-- SSO Google
-- [ ] Pedir issue retención de logs
+* [x] **Auditoría SSH:**
+- [ ] **Métricas de infraestructura:** monitorizar CPU, RAM, disco y load en DEV y HML.
+- [ ] **Métricas de Tomcat/JVM:** monitorizar recursos y comportamiento de Tomcat.
+- [ ] **Análisis de consumo vs recursos**: proponer aumento de recursos
 
-
-![[Pasted image 20261124092740.png]]

@@ -16,3 +16,16 @@ tags:
 - [ ] **Métricas de Tomcat/JVM:** monitorizar recursos y comportamiento de Tomcat.
 - [ ] **Análisis de consumo vs recursos**: proponer aumento de recursos
 
+{
+
+  "id": "lRNJmqIBwInUG28kT3U8",
+
+  "name": "metricbeat-brosco-dev",
+
+  "expiration": 1813436825407,
+
+  "api_key": "u5eXmwVFGDzHHcZMchxZwg",
+
+  "encoded": "bFJOSm1xSUJ3SW5VRzI4a1QzVTg6dTVlWG13VkZHRHpISGNaTWNoeFp3Zw=="
+
+}

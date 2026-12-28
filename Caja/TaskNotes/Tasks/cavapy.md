@@ -7,9 +7,6 @@ dateModified: 2026-12-28T09:12:26.943-03:00
 tags:
   - task
 ---
-
-Hola Mati, ¿qué tal? Tengo algunas consultas para avanzar con el despliegue de Cavapy en el servidor del cliente.
-
 **1. Variables de entorno**
 * Vi que la configuración de dev roshka es diferente a la prueba que habia en el servidor de cliente
 * Cuales serian las configuraciones correctas? 

@@ -9,6 +9,7 @@ tags:
 ---
 **1. Variables de entorno**
 * Vi que la configuración de dev roshka es diferente a la prueba que habia en el servidor de cliente
+* Los contenedores puedo bajar y matae hasta la base de datos? 
 * Cuales serian las configuraciones correctas? 
   
 **2. OCR**
